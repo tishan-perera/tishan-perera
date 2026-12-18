@@ -1,13 +1,13 @@
-<img src="assets/github-profile-banner.svg" alt="AI Automation Engineer. AI agents and workflows. LLM integrations. Human-in-the-loop by design. AI does the busywork. People make the call." width="100%">
+<img src="assets/github-profile-banner.svg" alt="Finance Operations & AI Automation. AI agents and workflows. LLM integrations. Human-in-the-loop by design. AI does the busywork. People make the call." width="100%">
 
 <p>
-  <img src="https://img.shields.io/badge/Open_to-AI_Automation_Engineer-14B8A6?style=flat&labelColor=0B1F33" alt="Open to AI Automation Engineer">
-  <img src="https://img.shields.io/badge/Location-Remote_(US)_%2F_Hybrid_NYC_or_Denver-14B8A6?style=flat&labelColor=0B1F33" alt="Remote (US) / Hybrid NYC or Denver">
+  <img src="https://img.shields.io/badge/Open_to-Finance_operations%2C_accounting_%26_finance_systems-14B8A6?style=flat&labelColor=0B1F33" alt="Open to: Finance operations, accounting & finance systems">
+  <img src="https://img.shields.io/badge/Location-Remote_(US)_%2F_New_York_City-14B8A6?style=flat&labelColor=0B1F33" alt="Remote (US) / New York City">
 </p>
 
-I build AI agents and workflows with a human in the loop. I'm an AI & Automation Engineer (contract, Oct 2026–present, remote) at Slicing Water. Previously I was Finance Analyst at Kane Kessler, P.C., from May 2023 to September 2026, and a volunteer tax preparer with the VITA program from January to April 2023.
+I'm a finance operations professional (5+ years AP/AR, close, reconciliation) building human-approved AI automation for finance workflows. Synthetic-data projects below. I was Finance Analyst at Kane Kessler, P.C., May 2023 – 2026, and a volunteer tax preparer with the VITA program from January to April 2023. I'm an AI & Automation Engineer (contract, Oct 2026–present, remote) at Slicing Water.
 
-I'm open to AI Automation Engineer roles — remote in the US, or hybrid in New York City or Denver. U.S. permanent resident, no sponsorship needed.
+I'm open to finance operations, accounting operations, and finance systems roles with an AI automation focus — remote in the US, or in New York City. U.S. permanent resident, no sponsorship needed.
 
 ## How I build
 
@@ -51,6 +51,6 @@ A driver-based forecast and budget-versus-actual model for fictional Fairhaven M
 
 ## Open to
 
-I'm open to **AI Automation Engineer** roles — Remote (US) / Hybrid NYC or Denver.
+I'm open to **finance operations, accounting operations, and finance systems** roles with an AI automation focus — Remote (US) / New York City.
 
 [Portfolio](https://tishan-perera.github.io/) · [LinkedIn](https://www.linkedin.com/in/tishan-perera/) · [GitHub](https://github.com/tishan-perera)
